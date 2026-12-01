@@ -1,0 +1,7 @@
+gender,fitur,H,p,epsilon2,signifikan (p<0.05)
+laki-laki,f0_median,284.21,1.4186593051261268e-57,0.389,True
+laki-laki,rms_aktif,299.13,9.283927270654335e-61,0.41,True
+laki-laki,centroid_mean,224.96,5.82566893152156e-45,0.306,True
+perempuan,f0_median,271.06,9.058905893726665e-55,0.371,True
+perempuan,rms_aktif,340.85,1.1174759358538446e-69,0.469,True
+perempuan,centroid_mean,73.43,2.982978071220375e-13,0.093,True

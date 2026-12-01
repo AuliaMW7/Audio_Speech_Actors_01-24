@@ -1,0 +1,9 @@
+emosi,rekaman,rekaman_ada_F0,rasio_voiced_rata2
+neutral,96,96,0.879
+calm,192,192,0.861
+happy,192,192,0.907
+sad,192,192,0.858
+angry,192,192,0.875
+fearful,192,192,0.884
+disgust,192,192,0.807
+surprised,192,192,0.858
